@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Zambian Flag Palette -->
+    <color name="zed_green">#19803E</color>
+    <color name="zed_orange">#F58120</color>
+    <color name="zed_red">#DE2010</color>
+    <color name="zed_black">#000000</color>
+
+    <!-- UI Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Background Overlay -->
+    <color name="black_overlay">#80000000</color> <!-- 50% transparent black -->
+</resources>
